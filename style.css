@@ -1,0 +1,214 @@
+.header{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(177, 180, 195);
+}
+.charts-conatiner{
+    height: 785px;
+    width: 750px;
+    margin: auto;
+}
+.charts-sort{
+    height: 49px;
+    width: 750px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.charts-up{
+    height: 100px;
+    width: 750px;
+    background: #6e9e3e;
+    background: linear-gradient(90deg, rgba(110, 158, 62, 1) 0%, rgba(87, 199, 178, 1) 71%, rgba(83, 193, 237, 1) 100%);
+    margin-top: 5px;
+    border-radius: 5px; 
+    display: flex;
+}
+.charts-new{
+    height: 100px;
+    width: 750px;
+    background: #c478cc;
+    background: linear-gradient(90deg, rgba(196, 120, 204, 1) 0%, rgba(194, 25, 25, 1) 87%);
+    margin-top: 5px;
+    border-radius: 5px;
+    display: flex;
+}
+.charts-down{
+    height: 100px;
+    width: 750px;
+    background: #252752;
+    background: linear-gradient(90deg, rgba(37, 39, 82, 1) 0%, rgba(252, 164, 244, 1) 100%);
+    margin-top: 5px;
+    border-radius: 5px;
+    display: flex;
+}
+.box-logo{
+    height: 49px;
+    width: 150px;
+}
+.box-links{
+    height: 49px;
+    width: 530px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family:Arial, Helvetica, sans-serif;
+    color: aliceblue;
+}
+.box-buttons{
+    height: 49px;
+    width: 80px;
+}
+.charts-rank{
+    height: 100px;
+    width: 85px;
+}
+.charts-info{
+    height: 100px;
+    width: 400px;
+}
+.charts-button{
+    height: 100px;
+    width: 185px;
+}
+.charts-img{
+    height: 100px;
+    width: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.box-logo img{
+    width: 150px;
+    height: 49px;
+}
+.header-center {
+  margin: auto;
+  width: 60%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffff;
+}
+
+.header-center a {
+  color: #ffffff;
+}
+
+.header-center .video {
+  color: red;
+}
+
+.header-center .photo {
+  color: #ffcc00;
+}
+.charts-sort .A{
+    background-color: #ffcc00;
+    border-radius: 5px;
+    border: none;
+    height: 25px;
+    width: 100px;
+    color: aliceblue;
+}
+.charts-sort .B{
+    background-color: #f91212;
+    border-radius: 5px;
+    border: none;
+    height: 25px;
+    width: 100px;
+    color: aliceblue;
+    margin-left: 5px;
+}
+.charts-sort .C{
+    background-color: #009a1c;
+    border-radius: 5px;
+    border: none;
+    height: 25px;
+    width: 100px;
+    color: aliceblue;
+    margin-left: 5px;
+}
+.charts-sort .D{
+    background-color: #a100ad;
+    border-radius: 5px;
+    border: none;
+    height: 25px;
+    width: 100px;
+    color: aliceblue;
+    margin-left: 5px;
+}
+.box-buttons .subscribe{
+    background-color: #a100ad;
+    color: aliceblue;
+    border-radius: 5px;
+    border: none;
+    height: 25px;
+    width: 100px;
+    margin-top: 15px;
+}
+.charts-rank .number{
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 35%;
+}
+.charts-rank .text-up{
+    color: #009a1c;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-left: 34%;
+}
+.charts-rank .text-new{
+    color: #ea7500;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-left: 26%;
+}
+.charts-rank .text-down{
+    color: #d70000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-left: 20%;
+}
+.charts-info .title{
+    color: #401181;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.charts-info .creators{
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.charts-button .play{
+    color: aliceblue;
+    background-color: #232ce5;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 120px;
+    margin-left: 35px;
+    margin-top: 20px;
+}
+.charts-button .buy{
+    color: aliceblue;
+    background-color: #199910;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 110px;
+    margin-left: 35px;
+    margin-top: 20px;
+}
+.charts-img .image{
+    height: 80px;
+    width: 80px;
+}
